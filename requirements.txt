@@ -1,0 +1,10 @@
+# Core dependencies
+streamlit>=1.31
+pandas>=1.5
+numpy>=1.23
+scikit-learn>=1.2
+openpyxl>=3.1
+shap>=0.41
+scipy
+urllib3<2
+requests<2.32
