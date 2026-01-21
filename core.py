@@ -316,9 +316,10 @@ def train_model(
     model.fit(X_tr, y_tr)
 
     y_pred = model.predict(X_te)
+    mse = mean_squared_error(y_te, y_pred)
     metrics = {
         "R2_test": float(r2_score(y_te, y_pred)),
-        "RMSE_test": float(mean_squared_error(y_te, y_pred, squared=False)),
+        "RMSE_test":  float(np.sqrt(mse)),
     }
 
     # penalty space: IMPORTANT transform (not fit_transform)
